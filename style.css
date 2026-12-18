@@ -46,6 +46,11 @@ a:hover {
   color: var(--accent);
 }
 
+/* Keep anchor targets clear of the sticky header */
+[id] {
+  scroll-margin-top: 88px;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
@@ -743,6 +748,10 @@ a:hover {
 
   .site-nav a {
     font-size: .82rem;
+  }
+
+  [id] {
+    scroll-margin-top: 118px;
   }
 
   .hero {
